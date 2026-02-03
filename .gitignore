@@ -1,0 +1,19 @@
+# Binaries
+bin/teldrive
+bin/
+
+# Configurations
+config/config.toml
+config/token.txt
+*.pid
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
